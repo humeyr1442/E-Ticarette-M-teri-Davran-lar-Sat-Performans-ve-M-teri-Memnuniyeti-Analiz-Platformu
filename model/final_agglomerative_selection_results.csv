@@ -1,0 +1,8 @@
+Algorithm,K,Silhouette,Davies_Bouldin,Min_Cluster,Max_Cluster,Min_Cluster_Percent,Max_Cluster_Percent
+Agglomerative,2,0.4619,1.064,788,4212,15.76,84.24
+Agglomerative,3,0.38006,0.97396,126,4212,2.52,84.24
+Agglomerative,4,0.34829,1.01403,126,3594,2.52,71.88
+Agglomerative,5,0.24735,1.09212,126,2654,2.52,53.08
+Agglomerative,6,0.24147,1.04553,126,1700,2.52,34.0
+Agglomerative,7,0.24772,1.0338,126,1700,2.52,34.0
+Agglomerative,8,0.24391,1.11708,126,1700,2.52,34.0

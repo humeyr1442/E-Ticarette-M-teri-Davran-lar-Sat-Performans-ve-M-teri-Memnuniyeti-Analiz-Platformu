@@ -1,0 +1,8 @@
+Algorithm,K,Silhouette,Davies_Bouldin,Min_Cluster,Max_Cluster,Min_Cluster_Percent,Max_Cluster_Percent
+KMeans,2,0.62259,0.73643,365,4635,7.3,92.7
+KMeans,3,0.38795,1.24297,195,3745,3.9,74.9
+KMeans,4,0.42345,0.89945,145,3784,2.9,75.68
+KMeans,5,0.26061,1.08369,145,2278,2.9,45.56
+KMeans,6,0.29817,0.98557,142,1634,2.84,32.68
+KMeans,7,0.29962,0.98763,88,1562,1.76,31.24
+KMeans,8,0.30414,0.96914,88,1379,1.76,27.58

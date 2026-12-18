@@ -1,0 +1,12 @@
+Degisken,Minimum,Ortalama,Medyan,Maksimum,Aykiri_Deger_Sayisi
+Order_Count,1.0,3.41,3.0,10.0,94
+Total_Spending,14.28,4355.81,2493.93,50628.15,333
+Avg_Order_Value,14.28,1262.89,794.48,25314.08,354
+Avg_Quantity,1.0,3.01,3.0,5.0,0
+Avg_Discount,0.0,67.3,18.34,2614.52,499
+Avg_Rating,1.0,3.9,4.0,5.0,70
+Avg_Delivery_Days,1.0,6.52,6.29,20.0,150
+Avg_Session_Duration,6.0,14.55,14.5,22.0,106
+Avg_Pages_Viewed,2.0,8.99,9.0,16.0,61
+Category_Count,1.0,2.74,2.0,8.0,4
+Payment_Method_Count,1.0,2.23,2.0,5.0,0

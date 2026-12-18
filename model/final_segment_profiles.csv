@@ -1,0 +1,5 @@
+Segment,Order_Count,Total_Spending,Avg_Order_Value,Avg_Quantity,Avg_Discount,Avg_Rating,Avg_Delivery_Days,Avg_Session_Duration,Avg_Pages_Viewed,Category_Count,Payment_Method_Count
+0,3.34,2714.18,718.84,2.9,24.3,3.9,6.52,14.55,8.98,2.69,2.2
+1,2.75,12418.05,4685.66,3.6,706.95,3.89,6.37,14.57,8.89,2.31,1.98
+2,4.18,7397.77,1747.28,3.2,201.5,3.92,6.54,14.48,9.0,3.22,2.52
+3,3.01,11860.16,4356.24,3.55,17.01,3.91,6.51,14.68,9.1,2.54,2.06
